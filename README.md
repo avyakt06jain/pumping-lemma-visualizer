@@ -204,9 +204,3 @@ npm run preview
 - **Sipser, M.** — *Introduction to the Theory of Computation* (Chapter 1: Regular Languages)
 - **Hopcroft, Ullman, Motwani** — *Introduction to Automata Theory, Languages, and Computation*
 - **Wikipedia** — [Pumping Lemma for Regular Languages](https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages)
-
----
-
-## 📄 License
-
-This project is developed for educational purposes as part of the **Theory of Automata and Formal Languages (TAFL)** coursework.
