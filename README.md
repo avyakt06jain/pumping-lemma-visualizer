@@ -2,7 +2,7 @@
 
 An interactive educational web application that visually explains the **Pumping Lemma for Regular Languages** — a fundamental theorem in the Theory of Automata and Formal Languages (TAFL).
 
-> **Live Demo**: Run locally with `npm run dev` and open `http://localhost:5173`
+> **Live Demo**: http://pumping-lemma-visualizer-mauve.vercel.app/
 
 ---
 
